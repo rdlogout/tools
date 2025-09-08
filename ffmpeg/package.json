@@ -1,0 +1,19 @@
+{
+	"name": "container",
+	"version": "1.0.0",
+	"description": "Container service with FFmpeg operations",
+	"main": "src/index.ts",
+	"scripts": {
+		"start": "bun run src/index.ts",
+		"dev": "bun --watch src/index.ts",
+		"build": "bun build src/index.ts --outdir ./dist"
+	},
+	"dependencies": {
+		"hono": "^3.12.0"
+	},
+	"devDependencies": {
+		"@types/node": "^20.10.0",
+		"bun-types": "latest"
+	},
+	"type": "module"
+}
